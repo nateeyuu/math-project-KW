@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Premium Collection | Maison de Beauté</title>
+    <!-- นำเข้าฟอนต์ Google Font เพื่อความละมุน -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- ลิงก์ไปที่ไฟล์ CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+        <div class="header-container">
+            <div class="brand-logo">MAISON</div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#" class="active">หน้าแรก</a></li>
+                    <li><a href="#">คอลเลกชัน</a></li>
+                    <li><a href="#">เกี่ยวกับเรา</a></li>
+                    <li><a href="#">บทความ</a></li>
+                </ul>
+            </nav>
+            <div class="header-utilities">
+                <a href="#" class="cart-btn">
+                    <span class="icon">👜</span>
+                    <span class="cart-count">2</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- [HERO SECTION] แบนเนอร์เปิดตัวเด่นๆ -->
+        <section class="hero-section">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <span class="hero-tag">NEW ARRIVAL</span>
+                <h2>Timeless Elegance</h2>
+                <p>สัมผัสความเรียบง่ายที่สะท้อนความหรูหราในตัวคุณ กับคอลเลกชันใหม่ล่าสุด</p>
+                <a href="#collection" class="cta-button">ค้นหาสินค้า</a>
+            </div>
+        </section>
+
+        <!-- [PRODUCT SECTION] โซนแสดงสินค้า -->
+        <section id="collection" class="products-section">
+            <div class="section-title">
+                <h2>Our Curated Pieces</h2>
+                <p>สินค้าแนะนำที่คัดสรรมาเพื่อไลฟ์สไตล์ที่โดดเด่นของคุณ</p>
+            </div>
+            
+            <!-- จัดเรียงสินค้าแบบ Grid อัตโนมัติ -->
+            <div class="products-grid">
+                
+                <!-- การ์ดสินค้า 1 -->
+                <article class="product-card">
+                    <div class="product-thumb">
+                        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500" alt="Minimalist Watch">
+                        <span class="badge">Hot</span>
+                    </div>
+                    <div class="product-info">
+                        <span class="category">Accessories</span>
+                        <h3>Classic Minimalist Watch</h3>
+                        <p class="price">4,500 บาท</p>
+                        <button class="add-cart-inside">เพิ่มในตะกร้า</button>
+                    </div>
+                </article>
+
+                <!-- การ์ดสินค้า 2 -->
+                <article class="product-card">
+                    <div class="product-thumb">
+                        <img src="https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=500" alt="Premium Perfume">
+                    </div>
+                    <div class="product-info">
+                        <span class="category">Fragrance</span>
+                        <h3>Eclat De Parfum</h3>
+                        <p class="price">3,200 บาท</p>
+                        <button class="add-cart-inside">เพิ่มในตะกร้า</button>
+                    </div>
+                </article>
+
+                <!-- การ์ดสินค้า 3 -->
+                <article class="product-card">
+                    <div class="product-thumb">
+                        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500" alt="Wireless Headphone">
+                    </div>
+                    <div class="product-info">
+                        <span class="category">Gadget</span>
+                        <h3>Acoustic Studio Headphone</h3>
+                        <p class="price">8,900 บาท</p>
+                        <button class="add-cart-inside">เพิ่มในตะกร้า</button>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- [FOOTER] ส่วนท้ายเว็บ -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <p>&copy; 2026 MAISON Official Store. All Rights Reserved.</p>
+            <div class="footer-links">
+                <a href="#">นโยบายความเป็นส่วนตัว</a>
+                <a href="#">เงื่อนไขการบริการ</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
